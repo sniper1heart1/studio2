@@ -1,3 +1,112 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "Fashion sale banner",
+      "imageUrl": "https://images.unsplash.com/photo-1685883785843-049df7767ce1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZmFzaGlvbiUyMHNhbGV8ZW58MHx8fHwxNzYxODIzNTAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fashion sale"
+    },
+    {
+      "id": "hero-2",
+      "description": "Electronics promotion banner",
+      "imageUrl": "https://images.unsplash.com/photo-1515940175183-6798529cb860?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0ZWNoJTIwZ2FkZ2V0c3xlbnwwfHx8fDE3NjE4NTEwMjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tech gadgets"
+    },
+    {
+      "id": "hero-3",
+      "description": "Home goods offer banner",
+      "imageUrl": "https://images.unsplash.com/photo-1646987916641-1f3c8992daa2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtb2Rlcm4lMjBpbnRlcmlvcnxlbnwwfHx8fDE3NjE3NjkxNzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern interior"
+    },
+    {
+      "id": "category-men",
+      "description": "Men's fashion category",
+      "imageUrl": "https://images.unsplash.com/photo-1557977275-d261356f567f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYWxlJTIwbW9kZWx8ZW58MHx8fHwxNzYxODIxMDE3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "male model"
+    },
+    {
+      "id": "category-women",
+      "description": "Women's fashion category",
+      "imageUrl": "https://images.unsplash.com/photo-1590399830217-8db7489f911e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmZW1hbGUlMjBtb2RlbHxlbnwwfHx8fDE3NjE4MjYxMjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "female model"
+    },
+    {
+      "id": "category-electronics",
+      "description": "Electronics category",
+      "imageUrl": "https://images.unsplash.com/photo-1615215271299-608ada121f72?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxnYWRnZXRzJTIwZmxhdGxheXxlbnwwfHx8fDE3NjE4NTM3Njl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gadgets flatlay"
+    },
+    {
+      "id": "category-beauty",
+      "description": "Beauty products category",
+      "imageUrl": "https://images.unsplash.com/photo-1618331680655-5c23b9c4d29b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb3NtZXRpY3MlMjBtYWtldXB8ZW58MHx8fHwxNzYxNzYxMzUyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cosmetics makeup"
+    },
+    {
+      "id": "category-home",
+      "description": "Home goods category",
+      "imageUrl": "https://images.unsplash.com/photo-1631679706909-1844bbd07221?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxsaXZpbmclMjByb29tfGVufDB8fHx8MTc2MTc5NDI3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "living room"
+    },
+    {
+      "id": "category-kids",
+      "description": "Kids fashion category",
+      "imageUrl": "https://images.unsplash.com/photo-1607453998774-d533f65dac99?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxoYXBweSUyMGNoaWxkcmVufGVufDB8fHx8MTc2MTg1Mzc2OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy children"
+    },
+    {
+      "id": "product-1-1",
+      "description": "Front view of a modern t-shirt",
+      "imageUrl": "https://images.unsplash.com/photo-1660578008905-162a1a46f21b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d2hpdGUlMjB0LXNoaXJ0fGVufDB8fHx8MTc2MTc5Nzk0OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white t-shirt"
+    },
+    {
+      "id": "product-1-2",
+      "description": "Back view of a modern t-shirt",
+      "imageUrl": "https://images.unsplash.com/photo-1516258454449-64fed1caa732?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0LXNoaXJ0JTIwbW9kZWx8ZW58MHx8fHwxNzYxODM2NTAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "t-shirt model"
+    },
+    {
+      "id": "product-2-1",
+      "description": "Stylish wireless headphones",
+      "imageUrl": "https://images.unsplash.com/photo-1580236176063-bea7f16aec30?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxoZWFkcGhvbmVzJTIwcHJvZHVjdHxlbnwwfHx8fDE3NjE4NDczMjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "headphones product"
+    },
+    {
+      "id": "product-3-1",
+      "description": "Elegant summer dress",
+      "imageUrl": "https://images.unsplash.com/photo-1542295669297-4d352b042bca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdW1tZXIlMjBkcmVzc3xlbnwwfHx8fDE3NjE3ODI0Mzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "summer dress"
+    },
+    {
+      "id": "product-4-1",
+      "description": "Organic skincare set",
+      "imageUrl": "https://images.unsplash.com/photo-1609097164468-b498a4ab436a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxza2luY2FyZSUyMGJvdHRsZXN8ZW58MHx8fHwxNzYxODUzNzY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "skincare bottles"
+    },
+    {
+      "id": "product-5-1",
+      "description": "Minimalist wooden chair",
+      "imageUrl": "https://images.unsplash.com/photo-1761052180945-9fcefc9a07d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtb2Rlcm4lMjBjaGFpcnxlbnwwfHx8fDE3NjE4MTU2NjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern chair"
+    },
+    {
+      "id": "product-6-1",
+      "description": "Colorful kids sneakers",
+      "imageUrl": "https://images.unsplash.com/photo-1584564515943-b54cbb61836b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxraWRzJTIwc2hvZXN8ZW58MHx8fHwxNzYxNzk5NTU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kids shoes"
+    },
+    {
+      "id": "product-7-1",
+      "description": "Smartwatch with multiple faces",
+      "imageUrl": "https://images.unsplash.com/photo-1719744755507-a4c856c57cf7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzbWFydHdhdGNoJTIwc2NyZWVufGVufDB8fHx8MTc2MTg1Mzc2OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smartwatch screen"
+    },
+    {
+      "id": "product-8-1",
+      "description": "Designer leather handbag",
+      "imageUrl": "https://images.unsplash.com/photo-1630698262410-7a6ef389cbe9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsZWF0aGVyJTIwaGFuZGJhZ3xlbnwwfHx8fDE3NjE4MDE3NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather handbag"
+    }
+  ]
 }

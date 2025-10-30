@@ -11,7 +11,7 @@ function findImage(id: string) {
     { "id": "category-men", "url": "https://picsum.photos/seed/catmen/400/500", "alt": "male model" },
     { "id": "category-women", "url": "https://picsum.photos/seed/catwomen/400/500", "alt": "female model" },
     { "id": "category-electronics", "url": "https://picsum.photos/seed/catelec/400/500", "alt": "gadgets flatlay" },
-    { "id": a"category-beauty", "url": "https://picsum.photos/seed/catbeauty/400/500", "alt": "cosmetics makeup" },
+    { "id": "category-beauty", "url": "https://picsum.photos/seed/catbeauty/400/500", "alt": "cosmetics makeup" },
     { "id": "category-home", "url": "https://picsum.photos/seed/cathome/400/500", "alt": "living room" },
     { "id": "category-kids", "url": "https://picsum.photos/seed/catkids/400/500", "alt": "happy children" },
     { "id": "product-1-1", "url": "https://picsum.photos/seed/p11/600/800", "alt": "white t-shirt" },
@@ -157,7 +157,7 @@ export const products: Product[] = [
     details: [
       { label: 'Includes', value: 'Cleanser, Serum, Moisturizer' },
       { label: 'Skin Type', value: 'All' },
-      { label 'Certifications', value: 'Organic, Cruelty-Free' },
+      { label: 'Certifications', value: 'Organic, Cruelty-Free' },
     ]
   },
   {

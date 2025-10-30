@@ -34,38 +34,39 @@ export const navLinks: NavLink[] = [
   { href: '/products?category=kids', label: 'Kids' },
   { href: '/products?category=home', label: 'Home' },
   { href: '/products?category=electronics', label: 'Electronics' },
+  { href: '/products?category=beauty', label: 'Cosmetics' },
 ];
 
 export const heroBanners: HeroBanner[] = [
   {
     id: 'banner-1',
-    title: "Fresh Season Styles",
-    subtitle: "Discover the new collection for Women & Men",
+    title: "Summer Styles are Here",
+    subtitle: "Up to 50% off on the new collection for Women & Men.",
     image: findImage('hero-1'),
     href: "/products?category=women",
-    ctaText: "Shop Now"
+    ctaText: "Shop Women"
   },
   {
     id: 'banner-2',
-    title: "Tech Up Your Life",
-    subtitle: "Latest gadgets and electronics at unbeatable prices",
+    title: "Upgrade Your Tech",
+    subtitle: "The latest gadgets and electronics at unbeatable prices.",
     image: findImage('hero-2'),
     href: "/products?category=electronics",
     ctaText: "Explore Tech"
   },
   {
     id: 'banner-3',
-    title: "Cozy Home Essentials",
-    subtitle: "Elevate your living space with our modern decor",
+    title: "Modern Home Essentials",
+    subtitle: "Elevate your living space with our stylish decor.",
     image: findImage('hero-3'),
     href: "/products?category=home",
-    ctaText: "Decorate Now"
+    ctaText: "Shop Home"
   },
 ];
 
 export const categories: Category[] = [
-  { id: 'men', name: "Men's", image: findImage('category-men'), href: '/products?category=men' },
-  { id: 'women', name: "Women's", image: findImage('category-women'), href: '/products?category=women' },
+  { id: 'men', name: "Men", image: findImage('category-men'), href: '/products?category=men' },
+  { id: 'women', name: "Women", image: findImage('category-women'), href: '/products?category=women' },
   { id: 'electronics', name: 'Electronics', image: findImage('category-electronics'), href: '/products?category=electronics' },
   { id: 'beauty', name: 'Beauty', image: findImage('category-beauty'), href: '/products?category=beauty' },
   { id: 'home', name: 'Home', image: findImage('category-home'), href: '/products?category=home' },
